@@ -1,69 +1,50 @@
-FS Manager
+<p align="left">
+  <img src="screenshots/app_icon.png" width="56" align="left" hspace="12"/>
+  <h1>FS Manager</h1>
+</p>
 
-Your Files. Your Control.
+[![Latest Release](https://img.shields.io/github/v/release/fahdpooppo-sudo/FS-Manager?label=Release&color=brightgreen&style=for-the-badge)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/fahdpooppo-sudo/FS-Manager/total?label=Downloads&color=blue&style=for-the-badge)](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#requirements)
+[![License](https://img.shields.io/github/license/fahdpooppo-sudo/FS-Manager?style=for-the-badge&color=orange)](LICENSE)
 
-Take control of your files with a modern and powerful file manager for Android.
-
-Browse, organize, edit, view, and manage your files with a collection of useful tools, all in one place.
-
-Built by F-Studio. Designed for simplicity.
-
----
-
-More Than a File Manager
-
-Everything you need to manage your files, right at your fingertips.
-
-Smart File Management
-
-Browse, copy, move, rename, delete, and organize your files and folders with ease.
-
-Built-in File Viewers
-
-Open images, documents, text files, and other supported formats without switching between multiple apps.
-
-Media Player
-
-Play your audio and video files directly inside FS Manager.
-
-Text & Code Editor
-
-Edit text files and source code with built-in editing tools.
-
-Archive Manager
-
-Create and extract supported compressed archives with ease.
-
-Personalized Experience
-
-Enjoy a clean interface with customizable appearance and dark and light themes.
+**FS Manager** is a fast, ad-free, privacy-first file manager and developer toolkit for Android — combining dual-pane file management, archive & APK/DEX tools, SQLite & code editors, encrypted vault storage, and local network sharing in one lightweight app.
 
 ---
 
-Designed for Everyday Use
+## Screenshots
 
-FS Manager brings essential file management tools together in one convenient experience.
+_Screenshots will appear automatically on the next emulator capture._
 
-Whether you're organizing documents, managing downloads, exploring folders, or editing files, FS Manager is designed to make everyday tasks easier.
+---
 
-Free. No Ads. No Subscriptions.
+## What's New in v2.2v
 
-FS Manager is currently completely free to use.
+- Create new release in FS manager.yml
+- Add files via upload
+- Add files via upload
+- Add files via upload
+- Delete .github/workflows/test.yml
+- Delete .github/workflows/generate-keystore.yml
 
-No advertisements. No subscriptions. No paid features.
+---
 
-Just the tools you need, without unnecessary distractions.
+## Key Features
 
-Be Part of the Journey
+- **Dual-Pane File Browser:** Smooth horizontal swipe between two independent folders with list, compact, and grid views.
+- **Developer & APK Toolkit:** MultiDex explorer & editor, binary `AndroidManifest.xml` decoder, APK resource extractor, APK signer (v1/v2/v3), and SQLite viewer.
+- **Code & Hex Editor:** Syntax highlighting, XML/JSON formatter, line numbers, search & replace, and safe Hex editor.
+- **Archives & Shizuku:** Full ZIP / 7Z / RAR support plus `Android/data` & `Android/obb` access via Shizuku.
+- **Privacy & Local Sharing:** Biometric Encrypted Vault, LAN File Server (HTTP / HTTPS), and built-in Audio & Video Player.
 
-FS Manager is currently in its Beta stage.
+---
 
-This is an opportunity to explore the app, test its features, and help shape its future.
+## Requirements
 
-Your feedback helps us identify issues, improve performance, and make FS Manager better with every update.
+- **Android 8.0 (Oreo)** or above (API 26+)
 
-The Journey Starts Here.
+## Download
 
-FS Manager 1.0 Beta
+[![Download Latest APK](https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.2v/FS%20manager-2.2vv.apk)
 
-Developed by F-Studio.
+> Direct file: **`FS manager-2.2vv.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
