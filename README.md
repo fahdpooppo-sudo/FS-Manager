@@ -21,11 +21,11 @@ _Screenshots will appear automatically on the next emulator capture._
 ## What's New in v
 
 - Update new release in FS manager.yml
+- Update new release in FS manager.yml
 - Create new release in FS manager.yml
 - Add files via upload
 - Add files via upload
 - Add files via upload
-- Delete .github/workflows/test.yml
 
 ---
 
