@@ -14,16 +14,17 @@
 
 ## Screenshots
 
-_Screenshots will appear automatically on the next emulator capture._
+| <img src="screenshots/screen_1.png" width="210"/> | <img src="screenshots/screen_2.png" width="210"/> | <img src="screenshots/screen_3.png" width="210"/> | <img src="screenshots/screen_4.png" width="210"/> |
+| :---: | :---: | :---: | :---: |
 
 ---
 
-## What's New in v
+## What's New in v2.2
 
 - Update new release in FS manager.yml
 - Update new release in FS manager.yml
+- Update new release in FS manager.yml
 - Create new release in FS manager.yml
-- Add files via upload
 - Add files via upload
 - Add files via upload
 
@@ -45,6 +46,6 @@ _Screenshots will appear automatically on the next emulator capture._
 
 ## Download
 
-[![Download Latest APK](https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v/FS%20manager-v.apk)
+[![Download Latest APK](https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.2/FS%20manager-2.2v.apk)
 
-> Direct file: **`FS manager-v.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
+> Direct file: **`FS manager-2.2v.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
