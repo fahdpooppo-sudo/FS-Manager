@@ -18,14 +18,14 @@ _Screenshots will appear automatically on the next emulator capture._
 
 ---
 
-## What's New in v2.2v
+## What's New in v
 
+- Update new release in FS manager.yml
 - Create new release in FS manager.yml
 - Add files via upload
 - Add files via upload
 - Add files via upload
 - Delete .github/workflows/test.yml
-- Delete .github/workflows/generate-keystore.yml
 
 ---
 
@@ -45,6 +45,6 @@ _Screenshots will appear automatically on the next emulator capture._
 
 ## Download
 
-[![Download Latest APK](https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.2v/FS%20manager-2.2vv.apk)
+[![Download Latest APK](https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v/FS%20manager-v.apk)
 
-> Direct file: **`FS manager-2.2vv.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
+> Direct file: **`FS manager-v.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
