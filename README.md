@@ -21,12 +21,10 @@
 
 ## What's New in v2.2
 
-- Update new release in FS manager.yml
-- Update new release in FS manager.yml
-- Update new release in FS manager.yml
-- Create new release in FS manager.yml
-- Add files via upload
-- Add files via upload
+- Dual-pane performance & stability improvements
+- MultiDex picker & binary AndroidManifest.xml viewer
+- 4-button media player controls with customizable seek duration
+- Expanded developer file support & drag-to-reorder file menu
 
 ---
 
@@ -46,6 +44,6 @@
 
 ## Download
 
-[![Download Latest APK](https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github)](https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.2/FS%20manager-2.2v.apk)
+<a href="https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.2/FS%20manager-2.2v.apk"><img src="https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github" height="28" alt="GET IT ON GitHub Releases"/></a> <a href="https://f-studio.pages.dev/w/b3c8bb2d-dd0b-42b8-9de0-d9c6e7f92ccd"><img src="screenshots/get_it_on_fstudio.png" height="28" alt="GET IT ON f-Studio Apps"/></a>
 
 > Direct file: **`FS manager-2.2v.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
