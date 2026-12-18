@@ -6,7 +6,7 @@
 [[https://img.shields.io/github/v/release/fahdpooppo-sudo/FS-Manager?label=Release&color=brightgreen&style=for-the-badge]](https://github.com/fahdpooppo-sudo/FS-Manager/releases/latest)
 [[https://img.shields.io/github/downloads/fahdpooppo-sudo/FS-Manager/total?label=Downloads&color=blue&style=for-the-badge]](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
 [[https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white]](#requirements)
-[[https://img.shields.io/github/license/fahdpooppo-sudo/FS-Manager?style=for-the-badge&color=orange]](LICENSE)
+[[https://img.shields.io/badge/License-All%20Rights%20Reserved-orange?style=for-the-badge]](LICENSE)
 
 **FS Manager** is a fast, ad-free, privacy-first file manager and developer toolkit for Android — combining dual-pane file management, archive & APK/DEX tools, SQLite & code editors, encrypted vault storage, and local network sharing in one lightweight app.
 
@@ -47,4 +47,7 @@
 <a href="https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.2/FS%20manager-2.2v.apk"><img src="https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github" height="28" alt="GET IT ON GitHub Releases"/></a> <a href="https://f-studio.pages.dev/FS-MANAGER"><img src="screenshots/get_it_on_fstudio.png" height="28" alt="GET IT ON f-Studio Apps"/></a>
 
 > Direct file: **`FS manager-2.2v.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
-> 
+
+---
+
+<sub>© 2026 F-Studio. All Rights Reserved.</sub>
