@@ -44,6 +44,6 @@
 
 ## Download
 
-<a href="https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.3/FS%20manager-2.3v.apk"><img src="https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github" height="28" alt="GET IT ON GitHub Releases"/></a> <a href="https://f-studio.pages.dev/w/b3c8bb2d-dd0b-42b8-9de0-d9c6e7f92ccd"><img src="screenshots/get_it_on_fstudio.png" height="28" alt="GET IT ON f-Studio Apps"/></a>
+<a href="https://github.com/fahdpooppo-sudo/FS-Manager/releases/download/v2.3/FS%20manager-2.3v.apk"><img src="https://img.shields.io/badge/GET%20IT%20ON-GitHub%20Releases-181717?style=for-the-badge&logo=github" height="28" alt="GET IT ON GitHub Releases"/></a> <a href="https://f-studio-apps.foo.ng/FS-MANAGER"><img src="screenshots/get_it_on_fstudio.png" height="28" alt="GET IT ON f-Studio Apps"/></a>
 
 > Direct file: **`FS manager-2.3v.apk`** — [View all releases](https://github.com/fahdpooppo-sudo/FS-Manager/releases)
