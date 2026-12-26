@@ -1,12 +1,27 @@
+Copyright (c) 2026 F-Studio. All Rights Reserved.
 
-Copyright (c) 2026 F-Studio. All rights reserved.
+PROPRIETARY SOFTWARE LICENSE — FS MANAGER
 
-FS Manager is proprietary software owned by F-Studio.
+This software, including its compiled Android application packages (APK and AAB), source code, interface assets, icons, visual designs, and accompanying language pack files, is the exclusive intellectual property of F-Studio.
 
-No permission is granted to copy, modify, redistribute, publish, sublicense, or reverse engineer the source code or any part of this software without prior written permission from F-Studio.
+Restrictions:
+1. You may NOT copy, modify, adapt, translate, or create derivative works based on this software or any of its components without prior written permission from F-Studio.
+2. You may NOT decompile, disassemble, reverse engineer, or attempt to extract the source code of the application.
+3. You may NOT sell, sublicense, or publish modified copies of this software. Redistribution of official, unmodified releases is permitted ONLY under the store distribution terms below.
 
-The application may be used by end users under the terms provided with its official release.
+Store Distribution & Non-Exclusivity Terms:
+1. Distribution of FS Manager is NOT exclusive to the "f-studio-apps" store.
+2. Any third-party app store, catalog, or platform is permitted to add, host, and distribute official, unmodified release packages (APK and AAB) of FS Manager in its store, provided that:
+   (a) The package remains completely unmodified and authentic (matching the official F-Studio release signature and checksum); and
+   (b) The store listing clearly states and displays the original source link:
+       Source:https://fstudio.foo.ng
 
-For permissions, feature requests, or other inquiries, please contact F-Studio.
+Personal Use:
+Permission is granted to download and run official, unmodified releases of FS Manager for personal or internal development use, provided all copyright and proprietary notices remain intact.
 
-Unauthorized copying, modification, or redistribution is prohibited.
+Contact:
+For permissions, licensing inquiries, or reports of unauthorized redistribution, please contact F-Studio:
+Website: https://f-studio.foo.ng
+Email: help.fstudio@outlook.com
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL F-STUDIO BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
