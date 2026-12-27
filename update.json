@@ -1,0 +1,12 @@
+{
+  "tools": {
+    "yt-dlp": {
+      "version": "2026.12.12",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp"
+    },
+    "ffmpeg": {
+      "version": "8.1.1",
+      "url": "https://github.com/hzw1199/Android-FFmpeg-Prebuilt/raw/main/ffmpeg-8.1.1/bin/ffmpeg"
+    }
+  }
+}
