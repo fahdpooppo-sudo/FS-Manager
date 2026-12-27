@@ -1,35 +1,62 @@
-# Gradle files
+# === Secrets & Signing (IMPORTANT) ===
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+local.properties
+google-services.json
+keystore.properties
+signing.properties
+
+# === Android / Gradle / Kotlin ===
+*.apk
+*.aab
+*.ap_
+*.dex
 .gradle/
 build/
-.kotlin/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
+app/build/
+*/build/
 captures/
 .externalNativeBuild/
 .cxx/
-*.aab
-*.apk
+*.hprof
 output-metadata.json
 
-# IntelliJ
-*.iml
+# === IDE & Editors ===
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
 
-# Keystore files
-*.jks
-*.keystore
+# === Node / Web / Cloudflare ===
+node_modules/
+dist/
+.next/
+.wrangler/
+.dev.vars
+npm-debug.log*
+yarn-error.log*
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
 
-# Android Profiling
-*.hprof
+# === OS & Misc ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.part
